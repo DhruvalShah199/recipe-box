@@ -1,0 +1,153 @@
+{
+ "id": "DhgoeZBo221",
+ "url": "https://www.instagram.com/p/DhgoeZBo221/",
+ "author": "eatsbykaterina",
+ "title": "Coconut curry dumpling bake",
+ "alt": "",
+ "serves": "2",
+ "minutes": 35,
+ "time_estimated": false,
+ "difficulty": "Easy",
+ "cuisine": "Asian-inspired",
+ "tags": [
+  "chicken",
+  "dinner",
+  "one-pan",
+  "bake",
+  "dumplings"
+ ],
+ "ingredients": [
+  {
+   "group": "",
+   "amount": "12 oz (340 g)",
+   "name": "frozen mini chicken wontons",
+   "key": "chicken wontons",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "",
+   "amount": "1 can (400 ml)",
+   "name": "full-fat coconut milk",
+   "key": "coconut milk",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "",
+   "amount": "1 tbsp",
+   "name": "Thai red curry paste",
+   "key": "red curry paste",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "",
+   "amount": "1 tbsp",
+   "name": "tamari or soy sauce",
+   "key": "soy sauce",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "",
+   "amount": "1 tsp",
+   "name": "sesame oil",
+   "key": "sesame oil",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "",
+   "amount": "1 tsp",
+   "name": "honey",
+   "key": "honey",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "",
+   "amount": "2 cloves",
+   "name": "garlic, minced",
+   "key": "garlic",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "",
+   "amount": "¼ tsp",
+   "name": "ground ginger",
+   "key": "ginger",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "",
+   "amount": "2 cups (60 g)",
+   "name": "baby spinach",
+   "key": "spinach",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "",
+   "amount": "2 tbsp",
+   "name": "green onions, chopped",
+   "key": "green onion",
+   "optional": true,
+   "guess": false
+  },
+  {
+   "group": "Toppings",
+   "amount": "1 tbsp",
+   "name": "chili crisp",
+   "key": "chili crisp",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "Toppings",
+   "amount": "2 tbsp",
+   "name": "fresh cilantro",
+   "key": "coriander leaves",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "Toppings",
+   "amount": "1 tsp",
+   "name": "sesame seeds",
+   "key": "sesame seeds",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "Toppings",
+   "amount": "½",
+   "name": "lime, juiced",
+   "key": "lime",
+   "optional": false,
+   "guess": false
+  }
+ ],
+ "utensils": [
+  "Oven",
+  "Baking dish",
+  "Whisk",
+  "Parchment paper",
+  "Foil",
+  "Measuring spoons"
+ ],
+ "steps": [
+  "Heat the oven to 400°F (200°C).",
+  "In a baking dish, whisk the coconut milk, curry paste, tamari, sesame oil, honey, garlic and ginger.",
+  "Stir in the spinach, and the green onions if using.",
+  "Add the frozen wontons and spoon some of the sauce over them.",
+  "Cover with parchment paper, then foil. Bake 25–30 minutes, until the wontons are cooked through.",
+  "Top with chili crisp, cilantro, sesame seeds and lime juice."
+ ],
+ "sources": [
+  "caption"
+ ],
+ "gaps": []
+}

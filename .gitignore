@@ -1,0 +1,9 @@
+# Working files that must stay out of this public repository
+posts/
+*links*.txt
+saved_*.json
+*.zip
+*backup*.json
+fetch.py
+read_video.py
+__pycache__/

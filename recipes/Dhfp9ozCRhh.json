@@ -1,0 +1,156 @@
+{
+ "id": "Dhfp9ozCRhh",
+ "url": "https://www.instagram.com/p/Dhfp9ozCRhh/",
+ "author": "feastlyfit",
+ "title": "High-protein matar paneer tikki chaat",
+ "alt": "pea patties",
+ "serves": "",
+ "minutes": 45,
+ "time_estimated": true,
+ "difficulty": "Easy",
+ "cuisine": "Indian",
+ "tags": [
+  "vegetarian",
+  "snack",
+  "high protein",
+  "air fryer",
+  "chaat"
+ ],
+ "ingredients": [
+  {
+   "group": "Tikkis",
+   "amount": "1 cup",
+   "name": "green peas (matar)",
+   "key": "peas",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "Tikkis",
+   "amount": "6–7 cloves",
+   "name": "garlic",
+   "key": "garlic",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "Tikkis",
+   "amount": "100 g",
+   "name": "low-fat paneer, grated",
+   "key": "paneer",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "Tikkis",
+   "amount": "1",
+   "name": "onion, chopped",
+   "key": "onion",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "Tikkis",
+   "amount": "3",
+   "name": "green chillies, chopped",
+   "key": "green chilli",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "Tikkis",
+   "amount": "2 tbsp",
+   "name": "besan (gram flour)",
+   "key": "besan",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "Tikkis",
+   "amount": "to taste",
+   "name": "salt",
+   "key": "salt",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "Tikkis",
+   "amount": "for brushing",
+   "name": "oil",
+   "key": "oil",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "Topping",
+   "amount": "",
+   "name": "curd (yogurt), salted",
+   "key": "curd",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "Topping",
+   "amount": "",
+   "name": "black pepper",
+   "key": "black pepper",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "Topping",
+   "amount": "",
+   "name": "green chutney",
+   "key": "green chutney",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "Topping",
+   "amount": "",
+   "name": "meethi imli (sweet tamarind) chutney",
+   "key": "tamarind chutney",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "Topping",
+   "amount": "",
+   "name": "onion, chopped",
+   "key": "onion",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "Topping",
+   "amount": "",
+   "name": "crunchy peanuts",
+   "key": "peanuts",
+   "optional": false,
+   "guess": false
+  }
+ ],
+ "utensils": [
+  "Air fryer or frying pan",
+  "Saucepan",
+  "Grinder or food processor",
+  "Mixing bowl",
+  "Grater",
+  "Brush"
+ ],
+ "steps": [
+  "Boil the peas, drain, and grind coarsely with the garlic.",
+  "Mix the pea paste with the paneer, onion, green chillies, besan and salt.",
+  "Shape into small tikkis (patties).",
+  "Brush lightly with oil and air-fry at 180°C for about 25 minutes, flipping halfway, until golden and crisp. The video says a pan works too.",
+  "Plate the tikkis and top with salted curd, black pepper, both chutneys, onion and peanuts."
+ ],
+ "sources": [
+  "caption",
+  "speech"
+ ],
+ "gaps": [
+  "Number of servings not given.",
+  "No amounts given for the curd, chutneys or peanuts."
+ ]
+}

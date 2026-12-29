@@ -1,0 +1,172 @@
+{
+ "id": "DhYfpcFz3jo",
+ "url": "https://www.instagram.com/p/DhYfpcFz3jo/",
+ "author": "priya_whatscooking",
+ "title": "Chickpea falafel wrap",
+ "alt": "falafal",
+ "serves": "",
+ "minutes": 15,
+ "time_estimated": false,
+ "difficulty": "Easy",
+ "cuisine": "Indian-Middle Eastern fusion",
+ "tags": [
+  "vegetarian",
+  "lunch",
+  "wrap",
+  "quick"
+ ],
+ "ingredients": [
+  {
+   "group": "Chickpea mixture",
+   "amount": "1 cup",
+   "name": "boiled chickpeas",
+   "key": "chickpeas",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "Chickpea mixture",
+   "amount": "",
+   "name": "onion, chopped",
+   "key": "onion",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "Chickpea mixture",
+   "amount": "",
+   "name": "parsley, chopped",
+   "key": "parsley",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "Chickpea mixture",
+   "amount": "",
+   "name": "jalapeños, chopped",
+   "key": "jalapeño",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "Chickpea mixture",
+   "amount": "1 tbsp",
+   "name": "imli (tamarind) chutney",
+   "key": "tamarind chutney",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "Chickpea mixture",
+   "amount": "1 tbsp",
+   "name": "coriander chutney",
+   "key": "coriander chutney",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "Chickpea mixture",
+   "amount": "to taste",
+   "name": "salt",
+   "key": "salt",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "Chickpea mixture",
+   "amount": "to taste",
+   "name": "black pepper",
+   "key": "black pepper",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "Chickpea mixture",
+   "amount": "to taste",
+   "name": "red chilli powder",
+   "key": "red chilli powder",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "To assemble",
+   "amount": "",
+   "name": "tortilla wraps",
+   "key": "tortilla",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "To assemble",
+   "amount": "",
+   "name": "hummus",
+   "key": "hummus",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "To assemble",
+   "amount": "",
+   "name": "onion, chopped",
+   "key": "onion",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "To assemble",
+   "amount": "",
+   "name": "lettuce",
+   "key": "lettuce",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "To assemble",
+   "amount": "",
+   "name": "sesame seeds",
+   "key": "sesame seeds",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "To assemble",
+   "amount": "a little",
+   "name": "coriander chutney",
+   "key": "coriander chutney",
+   "optional": false,
+   "guess": false
+  },
+  {
+   "group": "To assemble",
+   "amount": "for greasing",
+   "name": "oil",
+   "key": "oil",
+   "optional": false,
+   "guess": true
+  }
+ ],
+ "utensils": [
+  "Blender or food processor",
+  "Tawa or frying pan",
+  "Spatula",
+  "Chopping board",
+  "Knife"
+ ],
+ "steps": [
+  "Blend the chickpea mixture ingredients until coarse and grainy, thick enough to spread.",
+  "Spread the mixture evenly over one side of a tortilla.",
+  "Lay it mixture-side down on a hot, greased tawa or frying pan and cook until golden and slightly crisp.",
+  "Turn it out onto a board and spread hummus on the other side.",
+  "Add onion, lettuce, sesame seeds and a little coriander chutney.",
+  "Fold, then toast both sides until golden and crisp. Slice and serve."
+ ],
+ "sources": [
+  "caption",
+  "speech (time)"
+ ],
+ "gaps": [
+  "No amounts given for the onion, parsley, jalapeños, hummus, lettuce or sesame seeds.",
+  "Number of tortillas and servings not given.",
+  "The creator's 15 minutes assumes the prep is already done and the chickpeas are boiled."
+ ]
+}
